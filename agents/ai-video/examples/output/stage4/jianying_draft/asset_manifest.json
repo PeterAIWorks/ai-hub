@@ -1,0 +1,44 @@
+{
+  "title": "雨停之后",
+  "assets": [
+    {
+      "id": "s01",
+      "file": "s01.mp4",
+      "relative_path": "assets/s01.mp4",
+      "source": "agents/ai-video/examples/output/stage3/clips/s01.mp4"
+    },
+    {
+      "id": "s02",
+      "file": "s02.mp4",
+      "relative_path": "assets/s02.mp4",
+      "source": "agents/ai-video/examples/output/stage3/clips/s02.mp4"
+    },
+    {
+      "id": "s03",
+      "file": "s03.mp4",
+      "relative_path": "assets/s03.mp4",
+      "source": "agents/ai-video/examples/output/stage3/clips/s03.mp4"
+    },
+    {
+      "id": "s04",
+      "file": "s04.mp4",
+      "relative_path": "assets/s04.mp4",
+      "source": "agents/ai-video/examples/output/stage3/clips/s04.mp4"
+    },
+    {
+      "id": "s05",
+      "file": "s05.mp4",
+      "relative_path": "assets/s05.mp4",
+      "source": "agents/ai-video/examples/output/stage3/clips/s05.mp4"
+    },
+    {
+      "id": "s06",
+      "file": "s06.mp4",
+      "relative_path": "assets/s06.mp4",
+      "source": "agents/ai-video/examples/output/stage3/clips/s06.mp4"
+    }
+  ],
+  "subtitles": "subtitles.srt",
+  "voiceover": "assets/voiceover.wav",
+  "tts_mode": "dry-run-silence"
+}

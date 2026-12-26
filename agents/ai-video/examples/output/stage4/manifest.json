@@ -1,0 +1,7 @@
+{
+  "stage": "jianying",
+  "srt": "agents/ai-video/examples/output/stage4/subtitles.srt",
+  "voiceover": "agents/ai-video/examples/output/stage4/voiceover.wav",
+  "tts_mode": "dry-run-silence",
+  "draft_dir": "agents/ai-video/examples/output/stage4/jianying_draft"
+}

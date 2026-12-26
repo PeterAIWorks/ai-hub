@@ -1,0 +1,36 @@
+{
+  "title": "今天把 AI Theme 工作流跑通了",
+  "format": "1080x1350 竖版信息图",
+  "audience": "builder / 独立开发者",
+  "layout": [
+    "顶部一句钩子",
+    "中部三步方法",
+    "底部一个可执行结论"
+  ],
+  "palette": [
+    "#0F172A",
+    "#38BDF8",
+    "#F8FAFC",
+    "#FBBF24"
+  ],
+  "typography": "标题粗黑体，正文简洁无衬线，留白充足",
+  "must_include": [
+    "以前一条主题帖要花大约 40 分钟改文案、拆评论、想配图",
+    "现在先写原始笔记，再让工作流产出主帖、3 条自回复和信…",
+    "主帖只负责钩子和结论，细节放到自回复里"
+  ],
+  "avoid": [
+    "大段原文",
+    "超过 5 种颜色",
+    "无法核验的精确数据"
+  ],
+  "image_prompt": "Vertical 1080x1350 infographic poster, clean editorial layout, dark navy background, cyan accent, generous whitespace. Headline: 今天把 AI Theme 工作流跑通了. Three numbered steps derived from a builder workflow. Minimal icons, high readability, no photorealistic clutter, Chinese title with short labels, poster-ready composition.",
+  "alt_text": "信息图：今天把 AI Theme 工作流跑通了。展示三步方法与一个结论，适合作为主题帖配图。",
+  "source_takeaways": [
+    "以前一条主题帖要花大约 40 分钟改文案、拆评论、想配图",
+    "现在先写原始笔记，再让工作流产出主帖、3 条自回复和信息图提示词",
+    "主帖只负责钩子和结论，细节放到自回复里",
+    "自回复固定拆成「问题 / 方法 / 结果」，读者可以按需展开",
+    "配图用竖版信息图，只保留一个结论和三个要点"
+  ]
+}

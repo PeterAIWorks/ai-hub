@@ -1,0 +1,62 @@
+{
+  "stage": "video",
+  "provider": "dry-run",
+  "clip_count": 6,
+  "clips": [
+    {
+      "id": "s01",
+      "path": "agents/ai-video/examples/output/stage3/clips/s01.mp4",
+      "provider": "dry-run",
+      "mode": "ffmpeg-placeholder",
+      "resumed": false,
+      "prompt": "slow push-in. Gentle healing short-film motion, keep the 2D storybook illustration style, stable character identity, soft natural movement, no morphing, no extra limbs, no text.",
+      "duration_sec": 4.0
+    },
+    {
+      "id": "s02",
+      "path": "agents/ai-video/examples/output/stage3/clips/s02.mp4",
+      "provider": "dry-run",
+      "mode": "ffmpeg-placeholder",
+      "resumed": false,
+      "prompt": "gentle pan right. Gentle healing short-film motion, keep the 2D storybook illustration style, stable character identity, soft natural movement, no morphing, no extra limbs, no text.",
+      "duration_sec": 4.0
+    },
+    {
+      "id": "s03",
+      "path": "agents/ai-video/examples/output/stage3/clips/s03.mp4",
+      "provider": "dry-run",
+      "mode": "ffmpeg-placeholder",
+      "resumed": false,
+      "prompt": "slow push-in. Gentle healing short-film motion, keep the 2D storybook illustration style, stable character identity, soft natural movement, no morphing, no extra limbs, no text.",
+      "duration_sec": 4.5
+    },
+    {
+      "id": "s04",
+      "path": "agents/ai-video/examples/output/stage3/clips/s04.mp4",
+      "provider": "dry-run",
+      "mode": "ffmpeg-placeholder",
+      "resumed": false,
+      "prompt": "subtle character motion. Gentle healing short-film motion, keep the 2D storybook illustration style, stable character identity, soft natural movement, no morphing, no extra limbs, no text.",
+      "duration_sec": 4.0
+    },
+    {
+      "id": "s05",
+      "path": "agents/ai-video/examples/output/stage3/clips/s05.mp4",
+      "provider": "dry-run",
+      "mode": "ffmpeg-placeholder",
+      "resumed": false,
+      "prompt": "gentle pan left. Gentle healing short-film motion, keep the 2D storybook illustration style, stable character identity, soft natural movement, no morphing, no extra limbs, no text.",
+      "duration_sec": 5.0
+    },
+    {
+      "id": "s06",
+      "path": "agents/ai-video/examples/output/stage3/clips/s06.mp4",
+      "provider": "dry-run",
+      "mode": "ffmpeg-placeholder",
+      "resumed": false,
+      "prompt": "slow pull-back. Gentle healing short-film motion, keep the 2D storybook illustration style, stable character identity, soft natural movement, no morphing, no extra limbs, no text.",
+      "duration_sec": 4.5
+    }
+  ],
+  "checkpoint": "agents/ai-video/examples/output/stage3/checkpoint.json"
+}

@@ -1,0 +1,255 @@
+{
+  "id": "87775ADD-2870-4727-8EC7-E25129815ACB",
+  "name": "雨停之后",
+  "duration": 26000000,
+  "fps": 25,
+  "canvas_config": {
+    "width": 720,
+    "height": 1280,
+    "ratio": "9:16"
+  },
+  "materials": {
+    "videos": [
+      {
+        "id": "75E3AD09-B8B1-408F-89EE-E1383455E4E1",
+        "type": "video",
+        "path": "assets/s01.mp4",
+        "duration": 4000000,
+        "width": 720,
+        "height": 1280
+      },
+      {
+        "id": "023CCB3C-2ACB-48AE-A9CC-C7FD63B1C729",
+        "type": "video",
+        "path": "assets/s02.mp4",
+        "duration": 4000000,
+        "width": 720,
+        "height": 1280
+      },
+      {
+        "id": "B5D932EA-5F6F-418E-8EF7-509EF9C337C6",
+        "type": "video",
+        "path": "assets/s03.mp4",
+        "duration": 4500000,
+        "width": 720,
+        "height": 1280
+      },
+      {
+        "id": "32C319B9-DEC8-445F-A7CD-6235100CBBFD",
+        "type": "video",
+        "path": "assets/s04.mp4",
+        "duration": 4000000,
+        "width": 720,
+        "height": 1280
+      },
+      {
+        "id": "CE6ECFC5-2845-426B-B5DC-828089D0F9B0",
+        "type": "video",
+        "path": "assets/s05.mp4",
+        "duration": 5000000,
+        "width": 720,
+        "height": 1280
+      },
+      {
+        "id": "614DA65A-996A-4A39-A8CF-C6F03407610E",
+        "type": "video",
+        "path": "assets/s06.mp4",
+        "duration": 4500000,
+        "width": 720,
+        "height": 1280
+      }
+    ],
+    "audios": [
+      {
+        "id": "9CA81771-9E6F-4EFA-AF2A-D1FDBE9E6BF4",
+        "type": "extract_music",
+        "path": "assets/voiceover.wav",
+        "duration": 26000000
+      }
+    ],
+    "texts": [
+      {
+        "id": "19578FB4-D63F-4DA5-B9FE-2AD4EC4CE4EB",
+        "content": "雨还在下。橘猫坐在窗台，听水珠敲玻璃。",
+        "type": "subtitle"
+      },
+      {
+        "id": "295F3E94-A8B8-4870-9C3D-C05154AB5DC8",
+        "content": "雨丝慢慢变疏，窗边只剩轻轻的滴答声。",
+        "type": "subtitle"
+      },
+      {
+        "id": "A5E794E9-9FCC-4E7C-AFFE-3D325390431E",
+        "content": "第一缕阳光落进来，湿漉漉的石板开始发亮。",
+        "type": "subtitle"
+      },
+      {
+        "id": "6C481C68-42B4-4C71-9AFA-3AFD1A376F20",
+        "content": "屋檐还在滴水，一滴，又一滴，像把安静还给院子。",
+        "type": "subtitle"
+      },
+      {
+        "id": "F03BC51A-BB43-47A4-9B25-FBD6FCBD9C71",
+        "content": "它慢慢走下窗台，把一片落叶推回花盆边。",
+        "type": "subtitle"
+      },
+      {
+        "id": "21F50F12-BF2E-4067-A4E3-5DE2F1EF8CA5",
+        "content": "雨停之后，世界很小，也刚刚好。",
+        "type": "subtitle"
+      }
+    ]
+  },
+  "tracks": [
+    {
+      "id": "9DD9D902-AD07-4E94-831D-37A190DEBDC8",
+      "type": "video",
+      "segments": [
+        {
+          "id": "41174DD2-F06C-4DBC-BA54-E2852149703F",
+          "material_id": "75E3AD09-B8B1-408F-89EE-E1383455E4E1",
+          "target_timerange": {
+            "start": 0,
+            "duration": 4000000
+          },
+          "source_timerange": {
+            "start": 0,
+            "duration": 4000000
+          }
+        },
+        {
+          "id": "FBFBE761-428C-4BA5-9E85-C77DFCAED302",
+          "material_id": "023CCB3C-2ACB-48AE-A9CC-C7FD63B1C729",
+          "target_timerange": {
+            "start": 4000000,
+            "duration": 4000000
+          },
+          "source_timerange": {
+            "start": 0,
+            "duration": 4000000
+          }
+        },
+        {
+          "id": "5EFB2CAA-3F80-48EA-A5F6-6C42F500C5AF",
+          "material_id": "B5D932EA-5F6F-418E-8EF7-509EF9C337C6",
+          "target_timerange": {
+            "start": 8000000,
+            "duration": 4500000
+          },
+          "source_timerange": {
+            "start": 0,
+            "duration": 4500000
+          }
+        },
+        {
+          "id": "FB4297F3-E8B4-45D3-9444-57A0C055601B",
+          "material_id": "32C319B9-DEC8-445F-A7CD-6235100CBBFD",
+          "target_timerange": {
+            "start": 12500000,
+            "duration": 4000000
+          },
+          "source_timerange": {
+            "start": 0,
+            "duration": 4000000
+          }
+        },
+        {
+          "id": "257F48F6-021B-487D-9FB5-881E3B5D7F28",
+          "material_id": "CE6ECFC5-2845-426B-B5DC-828089D0F9B0",
+          "target_timerange": {
+            "start": 16500000,
+            "duration": 5000000
+          },
+          "source_timerange": {
+            "start": 0,
+            "duration": 5000000
+          }
+        },
+        {
+          "id": "1515EB83-E2C1-45F3-8608-72A0E720FE75",
+          "material_id": "614DA65A-996A-4A39-A8CF-C6F03407610E",
+          "target_timerange": {
+            "start": 21500000,
+            "duration": 4500000
+          },
+          "source_timerange": {
+            "start": 0,
+            "duration": 4500000
+          }
+        }
+      ]
+    },
+    {
+      "id": "427D0416-B434-485C-BBD9-CAE20F81825A",
+      "type": "text",
+      "segments": [
+        {
+          "id": "FB53D4E2-6852-477D-8609-C40FE5D78C39",
+          "material_id": "19578FB4-D63F-4DA5-B9FE-2AD4EC4CE4EB",
+          "target_timerange": {
+            "start": 0,
+            "duration": 4000000
+          }
+        },
+        {
+          "id": "ECF6AF0C-0CE0-47F2-8CBC-9F05D36E3D91",
+          "material_id": "295F3E94-A8B8-4870-9C3D-C05154AB5DC8",
+          "target_timerange": {
+            "start": 4000000,
+            "duration": 4000000
+          }
+        },
+        {
+          "id": "A94D6C8F-4F88-4E4B-8967-5955BEE1CE69",
+          "material_id": "A5E794E9-9FCC-4E7C-AFFE-3D325390431E",
+          "target_timerange": {
+            "start": 8000000,
+            "duration": 4500000
+          }
+        },
+        {
+          "id": "82BAA5E2-9EE7-4EA2-AE6E-4316D578E199",
+          "material_id": "6C481C68-42B4-4C71-9AFA-3AFD1A376F20",
+          "target_timerange": {
+            "start": 12500000,
+            "duration": 4000000
+          }
+        },
+        {
+          "id": "E61C1212-F150-4EDE-9DF5-DBCE323DB935",
+          "material_id": "F03BC51A-BB43-47A4-9B25-FBD6FCBD9C71",
+          "target_timerange": {
+            "start": 16500000,
+            "duration": 5000000
+          }
+        },
+        {
+          "id": "1781F6DA-79B7-4CA7-AAFD-8A89436A6949",
+          "material_id": "21F50F12-BF2E-4067-A4E3-5DE2F1EF8CA5",
+          "target_timerange": {
+            "start": 21500000,
+            "duration": 4500000
+          }
+        }
+      ]
+    },
+    {
+      "id": "B16235E3-C1D7-4A8B-93D4-F114832669F0",
+      "type": "audio",
+      "segments": [
+        {
+          "id": "5E2B9EAE-DA32-4710-BDE0-35806481B6A9",
+          "material_id": "9CA81771-9E6F-4EFA-AF2A-D1FDBE9E6BF4",
+          "target_timerange": {
+            "start": 0,
+            "duration": 26000000
+          },
+          "source_timerange": {
+            "start": 0,
+            "duration": 26000000
+          }
+        }
+      ]
+    }
+  ]
+}

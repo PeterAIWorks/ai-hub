@@ -1,0 +1,35 @@
+{
+  "completed": {
+    "s01": {
+      "finished_at": "2026-12-26T08:31:14+00:00",
+      "path": "agents/ai-video/examples/output/stage2/frames/s01.png",
+      "provider": "dry-run"
+    },
+    "s02": {
+      "finished_at": "2026-12-26T08:31:15+00:00",
+      "path": "agents/ai-video/examples/output/stage2/frames/s02.png",
+      "provider": "dry-run"
+    },
+    "s03": {
+      "finished_at": "2026-12-26T08:31:16+00:00",
+      "path": "agents/ai-video/examples/output/stage2/frames/s03.png",
+      "provider": "dry-run"
+    },
+    "s04": {
+      "finished_at": "2026-12-26T08:31:17+00:00",
+      "path": "agents/ai-video/examples/output/stage2/frames/s04.png",
+      "provider": "dry-run"
+    },
+    "s05": {
+      "finished_at": "2026-12-26T08:31:17+00:00",
+      "path": "agents/ai-video/examples/output/stage2/frames/s05.png",
+      "provider": "dry-run"
+    },
+    "s06": {
+      "finished_at": "2026-12-26T08:31:18+00:00",
+      "path": "agents/ai-video/examples/output/stage2/frames/s06.png",
+      "provider": "dry-run"
+    }
+  },
+  "updated_at": "2026-12-26T08:31:18+00:00"
+}

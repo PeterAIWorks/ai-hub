@@ -1,0 +1,85 @@
+{
+  "agent": "AI Video",
+  "stage": "script",
+  "mode": "dry-run",
+  "title": "雨停之后",
+  "logline": "雨停之后，一只橘猫把院子里的安静一点点找回来。",
+  "style_bible": "Consistent 2D storybook illustration, warm pastel palette, soft gouache texture, the same orange tabby cat with cream chest and round amber eyes, cozy window-side interior, gentle cinematic lighting, vertical composition, no text, no watermark.",
+  "aspect_ratio": "9:16",
+  "total_duration_sec": 26.0,
+  "brief": "# 雨停之后\n\n一只橘猫在窗台等雨停。雨停后，它看见屋檐滴水，阳光落在湿漉漉的石板上。它慢慢走下窗台，把一片落叶轻轻推回花盆边。\n\n希望做成 9:16 治愈系短片，适合发到 X：节奏慢、旁白短、画风统一为温暖的 2D 绘本插画。",
+  "scenes": [
+    {
+      "id": "s01",
+      "narration": "雨还在下。橘猫坐在窗台，听水珠敲玻璃。",
+      "duration_sec": 4.0,
+      "illustration_prompt": "orange tabby cat sitting on a wooden windowsill, rain streaks on glass, quiet indoor dusk, warm lamp glow",
+      "camera_motion": "slow push-in",
+      "subtitle": {
+        "start": 0.0,
+        "end": 4.0,
+        "text": "雨还在下。橘猫坐在窗台，听水珠敲玻璃。"
+      }
+    },
+    {
+      "id": "s02",
+      "narration": "雨丝慢慢变疏，窗边只剩轻轻的滴答声。",
+      "duration_sec": 4.0,
+      "illustration_prompt": "same orange tabby cat watching thinning rain, droplets sliding down the window, soft blue-gray light turning warmer",
+      "camera_motion": "gentle pan right",
+      "subtitle": {
+        "start": 4.0,
+        "end": 8.0,
+        "text": "雨丝慢慢变疏，窗边只剩轻轻的滴答声。"
+      }
+    },
+    {
+      "id": "s03",
+      "narration": "第一缕阳光落进来，湿漉漉的石板开始发亮。",
+      "duration_sec": 4.5,
+      "illustration_prompt": "sunlight breaking through clouds onto wet stone tiles outside the window, orange tabby cat lifting its head, golden rim light",
+      "camera_motion": "slow push-in",
+      "subtitle": {
+        "start": 8.0,
+        "end": 12.5,
+        "text": "第一缕阳光落进来，湿漉漉的石板开始发亮。"
+      }
+    },
+    {
+      "id": "s04",
+      "narration": "屋檐还在滴水，一滴，又一滴，像把安静还给院子。",
+      "duration_sec": 4.0,
+      "illustration_prompt": "close view of eaves dripping water into a small puddle, orange tabby cat paws on the windowsill, sparkling droplets",
+      "camera_motion": "subtle character motion",
+      "subtitle": {
+        "start": 12.5,
+        "end": 16.5,
+        "text": "屋檐还在滴水，一滴，又一滴，像把安静还给院子。"
+      }
+    },
+    {
+      "id": "s05",
+      "narration": "它慢慢走下窗台，把一片落叶推回花盆边。",
+      "duration_sec": 5.0,
+      "illustration_prompt": "orange tabby cat stepping down from the windowsill, gently pushing a fallen leaf back beside a flower pot, wet courtyard stones",
+      "camera_motion": "gentle pan left",
+      "subtitle": {
+        "start": 16.5,
+        "end": 21.5,
+        "text": "它慢慢走下窗台，把一片落叶推回花盆边。"
+      }
+    },
+    {
+      "id": "s06",
+      "narration": "雨停之后，世界很小，也刚刚好。",
+      "duration_sec": 4.5,
+      "illustration_prompt": "orange tabby cat sitting beside the flower pot after rain, calm courtyard, warm evening light, peaceful ending frame",
+      "camera_motion": "slow pull-back",
+      "subtitle": {
+        "start": 21.5,
+        "end": 26.0,
+        "text": "雨停之后，世界很小，也刚刚好。"
+      }
+    }
+  ]
+}

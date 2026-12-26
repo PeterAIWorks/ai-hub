@@ -1,0 +1,41 @@
+{
+  "completed": {
+    "s01": {
+      "finished_at": "2026-12-26T08:31:19+00:00",
+      "path": "agents/ai-video/examples/output/stage3/clips/s01.mp4",
+      "provider": "dry-run",
+      "mode": "ffmpeg-placeholder"
+    },
+    "s02": {
+      "finished_at": "2026-12-26T08:31:20+00:00",
+      "path": "agents/ai-video/examples/output/stage3/clips/s02.mp4",
+      "provider": "dry-run",
+      "mode": "ffmpeg-placeholder"
+    },
+    "s03": {
+      "finished_at": "2026-12-26T08:31:20+00:00",
+      "path": "agents/ai-video/examples/output/stage3/clips/s03.mp4",
+      "provider": "dry-run",
+      "mode": "ffmpeg-placeholder"
+    },
+    "s04": {
+      "finished_at": "2026-12-26T08:31:21+00:00",
+      "path": "agents/ai-video/examples/output/stage3/clips/s04.mp4",
+      "provider": "dry-run",
+      "mode": "ffmpeg-placeholder"
+    },
+    "s05": {
+      "finished_at": "2026-12-26T08:31:21+00:00",
+      "path": "agents/ai-video/examples/output/stage3/clips/s05.mp4",
+      "provider": "dry-run",
+      "mode": "ffmpeg-placeholder"
+    },
+    "s06": {
+      "finished_at": "2026-12-26T08:31:22+00:00",
+      "path": "agents/ai-video/examples/output/stage3/clips/s06.mp4",
+      "provider": "dry-run",
+      "mode": "ffmpeg-placeholder"
+    }
+  },
+  "updated_at": "2026-12-26T08:31:22+00:00"
+}

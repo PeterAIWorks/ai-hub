@@ -1,0 +1,50 @@
+{
+  "stage": "images",
+  "provider": "dry-run",
+  "frame_count": 6,
+  "frames": [
+    {
+      "id": "s01",
+      "path": "agents/ai-video/examples/output/stage2/frames/s01.png",
+      "provider": "dry-run",
+      "resumed": false,
+      "prompt": "Consistent 2D storybook illustration, warm pastel palette, soft gouache texture, the same orange tabby cat with cream chest and round amber eyes, cozy window-side interior, gentle cinematic lighting, vertical composition, no text, no watermark.\n\nScene s01: orange tabby cat sitting on a wooden windowsill, rain streaks on glass, quiet indoor dusk, warm lamp glow\n\nCamera: slow push-in\nConsistent character design, 2D storybook illustration, soft lighting, vertical 9:16 composition, no text, no watermark."
+    },
+    {
+      "id": "s02",
+      "path": "agents/ai-video/examples/output/stage2/frames/s02.png",
+      "provider": "dry-run",
+      "resumed": false,
+      "prompt": "Consistent 2D storybook illustration, warm pastel palette, soft gouache texture, the same orange tabby cat with cream chest and round amber eyes, cozy window-side interior, gentle cinematic lighting, vertical composition, no text, no watermark.\n\nScene s02: same orange tabby cat watching thinning rain, droplets sliding down the window, soft blue-gray light turning warmer\n\nCamera: gentle pan right\nConsistent character design, 2D storybook illustration, soft lighting, vertical 9:16 composition, no text, no watermark."
+    },
+    {
+      "id": "s03",
+      "path": "agents/ai-video/examples/output/stage2/frames/s03.png",
+      "provider": "dry-run",
+      "resumed": false,
+      "prompt": "Consistent 2D storybook illustration, warm pastel palette, soft gouache texture, the same orange tabby cat with cream chest and round amber eyes, cozy window-side interior, gentle cinematic lighting, vertical composition, no text, no watermark.\n\nScene s03: sunlight breaking through clouds onto wet stone tiles outside the window, orange tabby cat lifting its head, golden rim light\n\nCamera: slow push-in\nConsistent character design, 2D storybook illustration, soft lighting, vertical 9:16 composition, no text, no watermark."
+    },
+    {
+      "id": "s04",
+      "path": "agents/ai-video/examples/output/stage2/frames/s04.png",
+      "provider": "dry-run",
+      "resumed": false,
+      "prompt": "Consistent 2D storybook illustration, warm pastel palette, soft gouache texture, the same orange tabby cat with cream chest and round amber eyes, cozy window-side interior, gentle cinematic lighting, vertical composition, no text, no watermark.\n\nScene s04: close view of eaves dripping water into a small puddle, orange tabby cat paws on the windowsill, sparkling droplets\n\nCamera: subtle character motion\nConsistent character design, 2D storybook illustration, soft lighting, vertical 9:16 composition, no text, no watermark."
+    },
+    {
+      "id": "s05",
+      "path": "agents/ai-video/examples/output/stage2/frames/s05.png",
+      "provider": "dry-run",
+      "resumed": false,
+      "prompt": "Consistent 2D storybook illustration, warm pastel palette, soft gouache texture, the same orange tabby cat with cream chest and round amber eyes, cozy window-side interior, gentle cinematic lighting, vertical composition, no text, no watermark.\n\nScene s05: orange tabby cat stepping down from the windowsill, gently pushing a fallen leaf back beside a flower pot, wet courtyard stones\n\nCamera: gentle pan left\nConsistent character design, 2D storybook illustration, soft lighting, vertical 9:16 composition, no text, no watermark."
+    },
+    {
+      "id": "s06",
+      "path": "agents/ai-video/examples/output/stage2/frames/s06.png",
+      "provider": "dry-run",
+      "resumed": false,
+      "prompt": "Consistent 2D storybook illustration, warm pastel palette, soft gouache texture, the same orange tabby cat with cream chest and round amber eyes, cozy window-side interior, gentle cinematic lighting, vertical composition, no text, no watermark.\n\nScene s06: orange tabby cat sitting beside the flower pot after rain, calm courtyard, warm evening light, peaceful ending frame\n\nCamera: slow pull-back\nConsistent character design, 2D storybook illustration, soft lighting, vertical 9:16 composition, no text, no watermark."
+    }
+  ],
+  "checkpoint": "agents/ai-video/examples/output/stage2/checkpoint.json"
+}
